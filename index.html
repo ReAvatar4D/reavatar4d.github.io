@@ -7,7 +7,7 @@
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.container{max-width:var(--container);margin:0 auto;padding:0 var(--gutter)}
 .topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.8);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid #e5e5ea}
 .topbar .container{display:flex;align-items:center;justify-content:space-between;height:3rem}.topbar b{font-size:1rem}.topbar nav{display:flex;gap:1.4rem;font-size:.875rem}.topbar nav a{color:var(--muted)}.topbar nav a:hover{color:var(--text);text-decoration:none}
-.hero{text-align:center;padding:clamp(4rem,9vw,7rem) 0 2rem}.hero h1{margin:0;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.12;letter-spacing:-.01em}.hero h1 span{display:block}
+.hero{text-align:center;padding:clamp(4rem,9vw,7rem) 0 2rem}.hero h1{margin:0;font-size:clamp(1rem,4.3vw,2.95rem);line-height:1.12;letter-spacing:-.01em}.hero h1 span{display:block;white-space:nowrap}
 .authors{margin:1.6rem 0 .3rem;color:#424245}.aff{color:var(--muted);font-size:.9rem}.venue{display:inline-block;margin-top:1rem;padding:.2rem .9rem;border:1px solid var(--border);border-radius:999px;color:var(--muted);font-size:.875rem}
 .actions{display:flex;gap:.7rem;justify-content:center;margin-top:1.6rem;flex-wrap:wrap}.button{display:inline-flex;align-items:center;gap:.5rem;padding:.55rem 1.15rem;border-radius:999px;background:var(--surface);color:var(--text);font-size:.95rem}.button:hover{background:var(--surface-hover);text-decoration:none}
 .section{padding-top:var(--gap)}.section h2{font-size:2rem;margin:0 0 .6rem;letter-spacing:.004em}.lead{color:var(--muted);font-size:1.3125rem;line-height:1.4;max-width:46rem;margin:0 0 2rem}
@@ -26,7 +26,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.co
 pre{background:var(--surface-deep);border-radius:14px;padding:1.2rem;overflow:auto;font:0.85rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:#1d1d1f}footer{padding:var(--gap) 0 3rem;color:var(--muted);font-size:.875rem;text-align:center}
 </style></head><body>
 <header class="topbar"><div class="container"><b>ReAvatar4D</b><nav><a href="#avatar">4D Avatars</a><a href="#relighting">Relighting</a><a href="#animation">Animation</a><a href="#method">Method</a></nav></div></header>
-<section class="hero"><div class="container"><h1>Relightable and Animatable 4D Avatars<span>from a Casual Monocular Video</span></h1>
+<section class="hero"><div class="container"><h1><span>Relightable and Animatable 4D Avatars</span><span>from a Casual Monocular Video</span></h1>
 <p class="authors">Anonymous Authors</p><p class="aff">Imperial College London</p>
 <div class="actions"><a class="button" href="#avatar">4D Avatars</a><a class="button" href="#relighting">Relighting</a><a class="button" href="#animation">Animation</a></div></div></section>
 <section class="section" id="avatar"><div class="container" data-gallery="avatar"><div class="head"><div><h2>4D Avatars in the Wild</h2><p class="lead">From one casual monocular clip, a Wan2.2 video diffusion transformer generates 24 consistent views, which we reconstruct into a 4D Gaussian avatar that renders from any camera at any time.</p></div></div>
