@@ -1,1 +1,1 @@
-{"name": "yt01_hiphop_practice", "columns": ["Inputs", "Generated Target Videos", "Retargeting"], "size": [1786, 1048]}
+{"name": "yt01_hiphop_practice", "columns": ["Inputs", "Generated Target Videos", "Retargeting"], "labels": [["Subject / motion", 0.0, 0.1597, "src"], ["Generated views", 0.1776, 0.4827, "gen"], ["Re-driven avatar", 0.6782, 0.3218, "ret"]], "size": [1678, 960]}

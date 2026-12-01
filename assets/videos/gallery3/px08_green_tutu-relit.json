@@ -1,1 +1,1 @@
-{"name": "px08_green_tutu", "columns": ["4DGS Rendering", "Relighting"], "size": [1710, 1048]}
+{"name": "px08_green_tutu", "columns": ["4DGS Rendering", "Relighting"], "labels": [["4D Gaussian avatar", 0.0, 0.3261, "ren"], ["Relit \u00b7 static environment", 0.3442, 0.3261, "rel"], ["Relit \u00b7 rotating light", 0.6739, 0.3261, "rel"]], "size": [1656, 960]}
