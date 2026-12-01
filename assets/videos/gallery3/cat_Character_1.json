@@ -1,1 +1,1 @@
-{"name": "cat_Character_1", "columns": ["Source Video", "Group"], "labels": [["Source video", 0.0, 0.3896, "src"], ["Generated views  \u00b7  4D Gaussian avatar", 0.4113, 0.5887, "ren"]], "size": [1386, 960]}
+{"name": "cat_Character_1", "columns": ["Source Video", "Generated Target Videos", "4DGS Rendering"], "labels": [["Source video", 0.0, 0.3595, "src"], ["Generated views", 0.4101, 0.1798, "gen"], ["4D Gaussian avatar", 0.6405, 0.3595, "ren"]], "size": [1502, 960]}

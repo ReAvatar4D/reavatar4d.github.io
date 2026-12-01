@@ -1,1 +1,1 @@
-{"name": "px01_pink_boardwalk", "columns": ["Inputs", "Group"], "labels": [["Subject / motion", 0.0, 0.2406, "src"], ["Generated views  \u00b7  Re-driven avatar", 0.2675, 0.7325, "ret"]], "size": [1114, 960]}
+{"name": "px01_pink_boardwalk", "columns": ["Inputs", "Generated Target Videos", "Retargeting"], "labels": [["Subject / motion", 0.0, 0.2179, "src"], ["Generated views", 0.2797, 0.2195, "gen"], ["Re-driven avatar", 0.561, 0.439, "ret"]], "size": [1230, 960]}
