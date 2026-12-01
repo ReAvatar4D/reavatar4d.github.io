@@ -1,1 +1,1 @@
-{"name": "yt03_class_choreo", "columns": ["Source Video", "Generated Target Videos", "4DGS Rendering"], "labels": [["Source video", 0.0, 0.2769, "src"], ["Generated views", 0.2923, 0.4154, "gen"], ["4D Gaussian avatar", 0.7231, 0.2769, "ren"]], "size": [1950, 960]}
+{"name": "yt03_class_choreo", "columns": ["Source Video", "Group"], "labels": [["Source video", 0.0, 0.3896, "src"], ["Generated views  \u00b7  4D Gaussian avatar", 0.4113, 0.5887, "ren"]], "size": [1386, 960]}
