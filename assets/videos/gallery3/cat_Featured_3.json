@@ -1,1 +1,1 @@
-{"name": "cat_Featured_3", "columns": ["Source Video", "4DGS Rendering", "Generated Target Videos"], "labels": [["Source video", 0.0, 0.2564, "src"], ["4D Gaussians", 0.2925, 0.1538, "ren"], ["Generated multi-view videos (8 of 24)", 0.4824, 0.5176, "gen"]], "size": [2106, 960]}
+{"name": "cat_Featured_3", "columns": ["Source Video", "4DGS Rendering", "Generated Target Videos"], "labels": [["Source video", 0.0, 0.2564, "src"], ["4D Gaussians", 0.2925, 0.1538, "ren"], ["Generated multi-view videos", 0.4824, 0.5176, "gen"]], "size": [2106, 960]}
