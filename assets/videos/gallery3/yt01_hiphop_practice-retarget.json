@@ -1,1 +1,1 @@
-{"name": "yt01_hiphop_practice", "columns": ["Inputs", "Group"], "labels": [["Subject / motion", 0.0, 0.2406, "src"], ["Generated views  \u00b7  Re-driven avatar", 0.2675, 0.7325, "ret"]], "size": [1114, 960]}
+{"name": "yt01_hiphop_practice", "columns": ["Inputs", "Group"], "labels": [["Input", 0.0, 0.2406, "src"], ["Generated views  \u00b7  Re-driven avatar", 0.2675, 0.7325, "ret"]], "size": [1114, 960]}
