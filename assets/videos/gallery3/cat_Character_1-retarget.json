@@ -1,1 +1,1 @@
-{"name": "cat_Character_1", "columns": ["Inputs", "Retargeting", "Generated Target Videos"], "labels": [["Subject / motion", 0.0, 0.1307, "src"], ["4D Gaussians (intermediate)", 0.1678, 0.2634, "ret"], ["Retargeted multi-view videos (8 of 24)", 0.4683, 0.5317, "gen"]], "size": [2050, 960]}
+{"name": "cat_Character_1", "columns": ["Inputs", "Retargeting", "Generated Target Videos"], "labels": [["Subject / motion", 0.0, 0.1461, "src"], ["4D Gaussians", 0.1876, 0.1767, "ret"], ["Retargeted multi-view videos (8 of 24)", 0.4057, 0.5943, "gen"]], "size": [1834, 960]}
