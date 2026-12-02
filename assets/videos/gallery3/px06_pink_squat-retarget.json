@@ -1,0 +1,1 @@
+{"name": "px06_pink_squat", "columns": ["Inputs", "Generated Target Videos", "Retargeting"], "labels": [["Subject / motion", 0.0, 0.2179, "src"], ["Generated views", 0.2797, 0.2195, "gen"], ["Animated avatar", 0.561, 0.439, "ret"]], "size": [1230, 960]}
