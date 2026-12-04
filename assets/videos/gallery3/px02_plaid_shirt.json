@@ -1,1 +1,1 @@
-{"name": "px02_plaid_shirt", "labels": [["Source video", 0, 0.1572, "src"], ["Multi-view videos (top)  \u00b7  Animation (bottom)", 0.1816, 0.4767, "gen"], ["Relighting", 0.6828, 0.3172, "rel"]], "size": [2560, 714]}
+{"name": "px02_plaid_shirt", "labels": [["Source video", 0, 0.1405, "src"], ["4D Gaussians", 0.1623, 0.0843, "ren"], ["Multi-view videos (top)  \u00b7  Animation (bottom)", 0.2685, 0.4261, "gen"], ["Relighting", 0.7164, 0.2836, "rel"]], "size": [2560, 638]}
