@@ -1,1 +1,1 @@
-{"name": "px05_tennis_court", "labels": [["Source video", 0, 0.1405, "src"], ["4D Gaussians", 0.1623, 0.0843, "ren"], ["Multi-view videos (top)  \u00b7  Animation (bottom)", 0.2685, 0.4261, "gen"], ["Relighting", 0.7164, 0.2836, "rel"]], "size": [2560, 638]}
+{"name": "px05_tennis_court", "labels": [["Source video", 0, 0.1847, "src"], ["4D Gaussians", 0.2134, 0.1108, "ren"], ["Multi-view videos (top)  \u00b7  Drivers and animations (below)", 0.3529, 0.3714, "gen"], ["Relighting", 0.7531, 0.2469, "rel"]], "size": [2560, 840]}

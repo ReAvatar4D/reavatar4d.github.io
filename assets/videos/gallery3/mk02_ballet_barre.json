@@ -1,1 +1,1 @@
-{"name": "mk02_ballet_barre", "columns": ["Source Video", "4DGS Rendering", "Generated Target Videos"], "labels": [["Source video", 0.0, 0.2564, "src"], ["4D Gaussians", 0.2925, 0.1538, "ren"], ["Generated multi-view videos", 0.4824, 0.5176, "gen"]], "size": [2106, 960]}
+{"name": "mk02_ballet_barre", "labels": [["Source video", 0, 0.1847, "src"], ["4D Gaussians", 0.2134, 0.1108, "ren"], ["Multi-view videos (top)  \u00b7  Drivers and animations (below)", 0.3529, 0.3714, "gen"], ["Relighting", 0.7531, 0.2469, "rel"]], "size": [2560, 840]}
