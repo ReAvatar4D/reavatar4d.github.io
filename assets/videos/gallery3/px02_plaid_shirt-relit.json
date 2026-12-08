@@ -1,1 +1,0 @@
-{"name": "px02_plaid_shirt", "columns": ["Inputs", "4DGS Rendering", "Retarget Video", "Relighting8"], "labels": [["Input", 0.0, 0.1094, "src"], ["4D Gaussians", 0.1404, 0.1322, "ren"], ["Retargeted video", 0.3037, 0.2204, "gen"], ["Relit under 8 lighting conditions", 0.5551, 0.4449, "rel"]], "size": [2450, 960]}

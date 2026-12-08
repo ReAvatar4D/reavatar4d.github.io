@@ -1,1 +1,0 @@
-{"name": "px02_plaid_shirt", "columns": ["Inputs", "Retargeting", "Generated Target Videos"], "labels": [["Input", 0.0, 0.1461, "src"], ["4D Gaussians", 0.1876, 0.1767, "ret"], ["Retargeted multi-view videos", 0.4057, 0.5943, "gen"]], "size": [1834, 960]}
