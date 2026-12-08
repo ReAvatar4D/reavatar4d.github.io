@@ -1,1 +1,1 @@
-{"name": "px08_green_tutu", "labels": [["Source video", 0, 0.1847, "src"], ["4D Gaussians", 0.2134, 0.1108, "ren"], ["Multi-view videos (top)  \u00b7  Drivers and animations (below)", 0.3529, 0.3714, "gen"], ["Relighting", 0.7531, 0.2469, "rel"]], "size": [2560, 840]}
+{"name": "px08_green_tutu", "labels": [["Source video", 0.0, 0.2544843918191604, "src"], ["4D Gaussians", 0.29402798708288486, 0.15266307857911735, "ren"], ["Multi-view videos (top)  \u00b7  Drivers and animations (below)", 0.4862346609257266, 0.511724434876211, "gen"]], "size": [1858, 840]}
